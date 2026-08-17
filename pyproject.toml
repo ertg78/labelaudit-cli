@@ -1,0 +1,10 @@
+[project]
+name = 'labelaudit-cli'
+version = '0.1.0'
+description = 'Audit JSONL classification labels for rare classes and duplicate conflicts.'
+requires-python = '>=3.10'
+authors = [{ name = 'Mason Parker' }]
+dependencies = []
+
+[project.scripts]
+labelaudit = 'labelaudit:main'
